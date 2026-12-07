@@ -1,8 +1,17 @@
-# TICKR
+<div align="center">
 
-**Your AI document analyst for stocks and ETFs.** Type a ticker — TICKR sends an agent that hunts down recent SEC filings (10-K, 10-Q, 8-K, DEF 14A, Forms 3/4/5, or fund prospectus/N-CSR/N-PORT filings for ETFs), cross-checks live web data, and synthesizes everything into a single structured report: executive verdict, conviction score, deep insights, charts, and a findings grid with source links.
+<picture>
+  <img src="src/assets/logo.png" alt="Tickr logo" width="400">
+</picture>
 
-Everything runs **entirely in your browser** — there's no backend and no account. You bring the API key, TICKR brings the analyst.
+
+[![Live Demo](https://img.shields.io/badge/Website-online-brightgreen)](https://sandivd.github.io/tickr/)
+
+**Your AI document analyst for stocks and ETFs.** Type a ticker and TICKR will send an agent that hunts down recent SEC filings (10-K, 10-Q, 8-K, DEF 14A, Forms 3/4/5, or fund prospectus/N-CSR/N-PORT filings for ETFs), cross-checks live web data, and synthesizes everything into a single structured report.
+
+</div>
+
+Everything runs **entirely in your browser**! No backend and no account. You bring the API key, TICKR brings the analyst.
 
 > **Disclaimer:** AI can make mistakes. TICKR output is research assistance, not financial advice.
 
